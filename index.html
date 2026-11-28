@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mapa de Fãs • Inspirado em GTA VI</title>
+  <meta name="description" content="Mapa interativo de fãs inspirado em GTA VI, com base cartográfica ilustrativa original e locais de demonstração." />
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/theme.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/sidebar.css" />
+  <link rel="stylesheet" href="css/map.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <button type="button" class="sidebar__handle" id="sidebar-handle">
+        <span>Busca e filtros</span>
+        <span class="seta">▲</span>
+      </button>
+
+      <div class="sidebar__scroll">
+        <div class="brand">
+          <span class="brand__title">Mapa de Fãs</span>
+          <span class="brand__badge">não oficial</span>
+        </div>
+        <p class="brand__disclaimer">
+          Mapa ilustrativo • locais de demonstração. Conteúdo de fã, feito com arte própria,
+          sem vínculo oficial com a Rockstar Games ou a Take-Two Interactive.
+        </p>
+
+        <div class="search-box">
+          <input type="search" id="search-input" placeholder="Buscar por nome, região ou categoria..." />
+          <button type="button" class="btn-icon" id="btn-clear-search" title="Limpar busca">✕</button>
+        </div>
+
+        <div class="section-title">Progresso</div>
+        <div class="status-tabs" id="status-tabs"></div>
+
+        <div class="section-title">Categorias</div>
+        <div class="category-filters" id="category-filters"></div>
+        <p class="filters-hint">Nenhuma categoria marcada acima = todas as categorias ficam visíveis.</p>
+
+        <button type="button" class="btn-clear-filters" id="btn-clear-filters">Limpar filtros</button>
+
+        <div class="section-title">
+          Locais
+          <span id="results-count" class="results-count"></span>
+        </div>
+        <ul class="location-list" id="location-list"></ul>
+      </div>
+    </aside>
+
+    <div class="map-container">
+      <div id="map"></div>
+      <div class="map-badge">Mapa ilustrativo • locais de demonstração</div>
+      <div class="map-error" id="map-error">
+        <div class="map-error__box">
+          <h2>Não foi possível carregar o mapa</h2>
+          <p id="map-error-msg">Erro ao carregar a arte base do mapa.</p>
+          <p>
+            Rode um servidor local na pasta do projeto, por exemplo
+            <code>python -m http.server 8000</code>, e acesse
+            <code>http://localhost:8000</code> em vez de abrir o arquivo diretamente.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <script src="js/categories.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/normalize.js"></script>
+  <script src="js/coords.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

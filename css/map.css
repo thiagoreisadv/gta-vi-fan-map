@@ -1,0 +1,117 @@
+.leaflet-container {
+  background: #060811;
+  font-family: inherit;
+}
+
+.marker-icon {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  color: #0b0d14;
+  font-weight: 700;
+  background: var(--cat-color, var(--accent-blue));
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.35);
+}
+
+.marker-icon.favorito {
+  border-color: var(--warn);
+  box-shadow: 0 0 0 3px rgba(255, 210, 61, 0.35);
+}
+
+.marker-icon.visitado {
+  opacity: 0.55;
+}
+
+.leaflet-popup-content-wrapper {
+  background: var(--bg-panel);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.leaflet-popup-tip {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+}
+
+.leaflet-popup-content {
+  margin: 12px 14px;
+  min-width: 220px;
+}
+
+.card__header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.card__cat {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.card__title {
+  font-size: 15px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.card__meta {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin: 0 0 8px;
+}
+
+.card__desc {
+  font-size: 13px;
+  line-height: 1.4;
+  margin: 0 0 10px;
+}
+
+.card__actions {
+  display: flex;
+  gap: 6px;
+}
+
+.card__actions button {
+  flex: 1;
+  background: var(--bg-panel-alt);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: var(--radius-sm);
+  padding: 7px 6px;
+  font-size: 12px;
+}
+
+.card__actions button.ativo[data-acao="favorito"] {
+  border-color: var(--warn);
+  color: var(--warn);
+}
+
+.card__actions button.ativo[data-acao="visitado"] {
+  border-color: var(--ok);
+  color: var(--ok);
+}
+
+.leaflet-control-zoom a {
+  background: var(--bg-panel);
+  color: var(--text);
+  border-color: var(--border) !important;
+}
+
+.leaflet-control-attribution {
+  background: rgba(12, 14, 22, 0.75) !important;
+  color: var(--text-muted) !important;
+}
+
+.leaflet-control-attribution a {
+  color: var(--accent-blue) !important;
+}

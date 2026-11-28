@@ -1,0 +1,45 @@
+:root {
+  --bg: #0b0d14;
+  --bg-panel: #12141f;
+  --bg-panel-alt: #181b2a;
+  --border: #272b40;
+  --text: #e8e8f2;
+  --text-muted: #9a9cb5;
+
+  --accent-pink: #ff2d78;
+  --accent-pink-soft: rgba(255, 45, 120, 0.18);
+  --accent-blue: #2dd4ff;
+  --accent-blue-soft: rgba(45, 212, 255, 0.18);
+
+  --ok: #39e58c;
+  --warn: #ffd23d;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+::selection {
+  background: var(--accent-pink-soft);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
